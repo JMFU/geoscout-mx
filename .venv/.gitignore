@@ -1,0 +1,44 @@
+# created by virtualenv automatically
+*.env
+# --- Seguridad ---
+.env
+*.token
+credentials.json
+
+# --- Entorno Virtual ---
+.env
+.venv/
+env/
+venv/
+ENV/
+bin/
+lib/
+develop-eggs/
+dist/
+eggs/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+
+# --- Datos Locales (No subir al repo) ---
+data/raw/*
+data/processed/*.gpkg
+data/processed/*.shp
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# --- IDEs (PyCharm / VS Code) ---
+.idea/
+.vscode/
+*.swp
+*.iml
+
+# --- Python Cache ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Logs ---
+*.log
